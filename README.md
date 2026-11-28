@@ -43,7 +43,7 @@ An end-to-end Retrieval-Augmented Generation (RAG) web assistant in Hebrew built
 ## Setup & Running Locally
 
 1. Clone the repository:
-   git clone https://github.com/gitChani/phoenix-bot.git
+   git clone https://github.com/Chani-Frank/phoenix-bot.git
    cd phoenix-bot
 
 2. Install dependencies:
