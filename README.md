@@ -74,7 +74,7 @@ An end-to-end Retrieval-Augmented Generation (RAG) web assistant in Hebrew built
 Built collaboratively during the Open Code AI Hackathon by **Chani Frank** and **Hadas Dinai**:
 
 - **Chani Frank** — Led the backend architecture and core AI pipeline (data ingestion, chunking, embeddings, Supabase vector search, RAG orchestration, and caching), while also contributing to frontend integration.
-- **[Hadas Dinai]** — Led the frontend design and user experience (Streamlit UI, RTL styling, interactive glossary tooltips, and streaming presentation), while also contributing to backend components and deployment.
+- **Hadas Dinai** — Led the frontend design and user experience (Streamlit UI, RTL styling, interactive glossary tooltips, and streaming presentation), while also contributing to backend components and deployment.
 
 
 ---
