@@ -89,7 +89,7 @@ st.markdown(f"""
     [data-testid="stSidebar"] [data-testid="stExpander"] summary {{
         font-weight: 600; color: {NAVY};
     }}
-    /* בתוך ה-summary: האייקון הוא הילד הראשון ולכן ב-RTL נוחת בימין. הופכים כדי שהחץ יהיה בקצה השמאלי והתווית בימין */
+    /* בתוך ה-summary: האייקון הוא הילד ה-1 ולכן ב-RTL נוחת בימין. הופכים כדי שהחץ יהיה בקצה השמאלי והתווית בימין */
     [data-testid="stSidebar"] [data-testid="stExpander"] summary > span {{ flex-direction: row-reverse; }}
     [data-testid="stSidebar"] .stButton button {{ text-align: right; justify-content: flex-start; font-size: 0.9rem; padding: 0.55rem 0.8rem; }}
     [data-testid="stSidebar"] [role="tablist"] {{ gap: 4px; }}
@@ -936,3 +936,4 @@ if prompt:
     st.session_state.busy = False
     st.session_state.processing = None
     st.rerun()  # מרענן כדי שהשדה והכפתורים יחזרו להיות פעילים
+##
